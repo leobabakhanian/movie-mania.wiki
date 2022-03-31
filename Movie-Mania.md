@@ -4,7 +4,7 @@ Our site was created for you to chat with others about anything film related, to
 
 ***
 
-## Login/Register
+## [[Login & Register|Login-&-Register]]
 ![Sign Up](https://i.imgur.com/R4qpE4X.png)
 
 ## Landing/Home
