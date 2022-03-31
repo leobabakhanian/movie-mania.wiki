@@ -4,14 +4,4 @@ Our site was created for you to chat with others about anything film related, to
 
 ***
 
-## [[Login & Register|Login-&-Register]]
-![Sign Up](https://i.imgur.com/R4qpE4X.png)
-
-## Landing/Home
-![Main](https://i.imgur.com/K2tp0f8.png)
-
-## Movie Search
-![Movie Search](https://i.imgur.com/mO2IqpQ.png)
-
-## Our Lists
-![Top 5](https://i.imgur.com/5Bde1hT.png)
+## [Login & Register](https://github.com/leobabakhanian/movie-mania/wiki/Login-&-Register)
