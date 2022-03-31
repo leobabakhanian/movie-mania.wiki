@@ -1,6 +1,6 @@
 **Movie Mania**
 
-* [Home](https://github.com/leobabakhanian/movie-mania/wiki/Movie-Mania)
+* [Home](https://github.com/leobabakhanian/movie-mania/wiki)
 
 **Site Navigation & Uses**
 
