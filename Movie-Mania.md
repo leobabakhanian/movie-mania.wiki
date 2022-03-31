@@ -2,7 +2,6 @@ Welcome to the Movie Mania wiki!
 
 Our site was created for you to chat with others about anything film related, to search for movies, and to check out top movie lists. This Wiki includes all pages of the site with steps on how to  make full use of every feature available. 
 
-![Sign In](https://i.imgur.com/bUclFIA.png)
 ![Sign Up](https://i.imgur.com/R4qpE4X.png)
 ![Main](https://i.imgur.com/K2tp0f8.png)
 ![Movie Search](https://i.imgur.com/mO2IqpQ.png)
