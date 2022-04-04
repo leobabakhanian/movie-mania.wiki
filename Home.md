@@ -6,4 +6,4 @@ Our site was created for you to chat with others about anything film related, to
 ## TEAM
 Leo             |  Vardges
 :-------------------------:|:-------------------------:
-![](https://avatars.githubusercontent.com/u/36292547?v=4)  |  ![](https://avatars.githubusercontent.com/u/92771682?v=4)
+![]([https://avatars.githubusercontent.com/u/36292547?v=4](https://github.com/leobabakhanian))  |  ![](https://avatars.githubusercontent.com/u/92771682?v=4)
