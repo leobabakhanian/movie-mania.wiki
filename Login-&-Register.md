@@ -1,3 +1,5 @@
+Welcome to site! Here will be your first page and in order to view the pages on the site, search for movies, or make any discussion posts you must be signed up. Below is a brief explanation and picture of the login and signup setup. 
+
 ![](https://i.imgur.com/bUclFIA.png)
 
 To be able to make posts and interact with other members, users must register an account. To do this, simply click on the top right "Sign in" button where you will be linked to our login page. 
